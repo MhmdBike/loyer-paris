@@ -2058,6 +2058,92 @@ button, input, select, textarea {
   font-size: 1.35rem;
   margin-top: 0.15rem;
 }
+/* ==========================================================================
+   Insurance Notice Banner (الحاوية الإعلانية العلوية)
+   ========================================================================== */
+
+.insurance-notice-banner {
+  background-color: var(--color-primary-light);
+  border: 1px solid var(--color-primary-border);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.35rem;
+  margin: 1.25rem 0 1.5rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  position: relative;
+  box-shadow: var(--shadow-sm);
+  box-sizing: border-box;
+}
+
+.insurance-notice-banner .inb-badge {
+  position: absolute;
+  top: -10px;
+  left: 1rem;
+  background-color: var(--color-primary);
+  color: var(--color-white, #ffffff);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.insurance-notice-banner .inb-content {
+  flex: 1;
+  padding-top: 2px;
+}
+
+.insurance-notice-banner .inb-title {
+  margin: 0 0 0.25rem 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-slate-900);
+}
+
+.insurance-notice-banner .inb-text {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--color-slate-700);
+  line-height: 1.4;
+}
+
+.insurance-notice-banner .inb-btn {
+  background-color: var(--color-primary);
+  color: var(--color-white, #ffffff) !important;
+  text-decoration: none !important;
+  padding: 0.55rem 1.15rem;
+  border-radius: var(--radius-sm, 8px);
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform var(--transition-fast, 0.2s ease), box-shadow var(--transition-fast, 0.2s ease);
+}
+
+.insurance-notice-banner .inb-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+/* تجاوب الحاوية العلوية على الهواتف */
+@media (max-width: 580px) {
+  .insurance-notice-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.25rem 1rem 1rem 1rem;
+  }
+  
+  .insurance-notice-banner .inb-btn {
+    width: 100%;
+    justify-content: center;
+    margin-top: 0.5rem;
+  }
+}
 
 /* FAQ Accordion */
 .faq-container {
